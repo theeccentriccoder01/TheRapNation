@@ -46,7 +46,7 @@ Okay, aiming for maximum conciseness while covering all bases in a single sectio
 
 ---
 
-- Get your [Necessary Variables]( https://github.com/eccentriccoder01/TheRapNation/main/sample.env)
+- Get your [Necessary Variables]( https://github.com/theeccentriccoder/TheRapNation/main/sample.env)
 ---
 
 ### 🔧 Quick Setup
@@ -70,7 +70,7 @@ Okay, aiming for maximum conciseness while covering all bases in a single sectio
    ```
 5. **Clone the Repository**
    ```bash
-   git clone https://github.com/eccentriccoder01/TheRapNation && cd TheRapNation
+   git clone https://github.com/theeccentriccoder/TheRapNation && cd TheRapNation
    ```
 6. **Install Requirements**
    ```bash
@@ -139,6 +139,6 @@ This project is open-source and available under the MIT License.
 
 ## 📞 Contact
 
-Developed by [Eccentric Explorer](https://eccentriccoder01.github.io/Me)
+Developed by [Eccentric Explorer](https://theeccentriccoder.github.io/Me)
 
 Feel free to reach out with any questions or feedback\!

@@ -17,7 +17,7 @@ async def help(client: Client, message: Message):
             [
                 [
                     InlineKeyboardButton(
-                        "ƨσʋяcɛ", url=f"https://github.com/eccentriccoder01/TheRapNation"
+                        "ƨσʋяcɛ", url=f"https://github.com/theeccentriccoder/TheRapNation"
                     )
                 ]
             ]
@@ -34,7 +34,7 @@ async def clones(client: Client, message: Message):
             [
                 [
                     InlineKeyboardButton(
-                        "ƨσʋяcɛ", url=f"https://github.com/eccentriccoder01/TheRapNation"
+                        "ƨσʋяcɛ", url=f"https://github.com/theeccentriccoder/TheRapNation"
                     )
                 ]
             ]
@@ -114,3 +114,4 @@ Tʜɪs ᴍᴏᴅᴜʟᴇ ᴘʀᴏᴠɪᴅᴇs ᴜᴛɪʟɪᴛʏ ᴄᴏᴍᴍᴀ�
 ### Cᴏᴍᴍᴀɴᴅs:
 - `/ʀᴇᴘᴏ`: Gᴇᴛ ᴛʜᴇ ʟɪɴᴋ ᴛᴏ ᴛʜᴇ ʙᴏᴛ's sᴏᴜʀᴄᴇ ᴄᴏᴅᴇ ʀᴇᴘᴏsɪᴛᴏʀʏ.
 """
+

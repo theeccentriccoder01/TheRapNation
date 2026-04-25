@@ -39,7 +39,7 @@ GOOGLE_API_KEY = getenv("GOOGLE_API_KEY")
 
 UPSTREAM_REPO = getenv(
     "UPSTREAM_REPO",
-    "https://github.com/eccentriccoder01/TheRapNation",
+    "https://github.com/theeccentriccoder/TheRapNation",
 )
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
 GIT_TOKEN = getenv(
@@ -129,3 +129,4 @@ if SUPPORT_CHAT:
         raise SystemExit(
             "[ERROR] - Your SUPPORT_CHAT url is wrong. Please ensure that it starts with https://"
         )
+
