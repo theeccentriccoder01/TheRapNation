@@ -39,7 +39,7 @@ GOOGLE_API_KEY = getenv("GOOGLE_API_KEY")
 
 UPSTREAM_REPO = getenv(
     "UPSTREAM_REPO",
-    "https://github.com/theeccentriccoder/TheRapNation",
+    "https://github.com/theeccentriccoder01/TheRapNation",
 )
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
 GIT_TOKEN = getenv(
